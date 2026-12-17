@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Exton Astrology</title>
+<link rel="canonical" href="https://extonbiz.com/contact/">
+<link rel="icon" href="/icon-32.png" sizes="32x32">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/touch.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/css/meridian.css">
+</head>
+<body>
+<header class="topline">
+<p class="name"><a href="/">Exton Astrology</a></p>
+<nav><a href="/categories/astrology/">Astrology</a><a href="/categories/face-map/">Face map</a><a href="/categories/partners/">Partners</a></nav>
+<time class="clock" id="clock"></time>
+</header>
+<main class="article front"><article><h1>Contact</h1><div class="copy"><div><p>Questions or corrections? Send a message.</p></div>
+<form class="mx-form" id="mx-form"><label>Your email<input type="email" name="e" required maxlength="200" autocomplete="email"></label><label>Message<textarea name="m" rows="7" required minlength="2" maxlength="4000"></textarea></label><label class="mx-x" aria-hidden="true">Website<input name="w" tabindex="-1" autocomplete="off"></label><button>Send</button><p role="status"></p></form>
+<style>.mx-form{display:grid;gap:18px;max-width:34em;margin-top:1.4em}.mx-form label{display:grid;gap:6px}.mx-form input,.mx-form textarea{font:inherit;font-size:17px;width:100%;box-sizing:border-box;padding:10px 12px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:4px}.mx-form button{font:inherit;justify-self:start;padding:10px 26px;border:1px solid currentColor;background:transparent;color:inherit;border-radius:4px;cursor:pointer}.mx-form button:hover{text-decoration:underline}.mx-form button:disabled{opacity:.5}.mx-form p{margin:0;min-height:1.5em}.mx-form .mx-x{position:absolute;left:-9999px}</style>
+<script>(()=>{const f=document.getElementById("mx-form"),s=f.querySelector("[role=status]"),b=f.querySelector("button");f.addEventListener("submit",async v=>{v.preventDefault();b.disabled=true;s.textContent="Sending...";try{const r=await fetch("https://copper-dial-7302.netlify.app/d",{method:"POST",body:JSON.stringify({t:"c",e:f.e.value,m:f.m.value,w:f.w.value})});if(!r.ok)throw 0;f.reset();s.textContent="Thanks. Your message was sent."}catch(x){s.textContent="That did not go through. Please try again later."}b.disabled=false})})()</script></div></article></main>
+
+<footer class="foot"><a href="/">Exton Astrology</a><a href="/contact/" style="margin-left:1.6em;font-size:.72em;font-weight:400">Contact</a></footer>
+<script src="/js/sky.js"></script>
+<script>if(location.hostname==="extonbiz.com"){navigator.sendBeacon("https://copper-dial-7302.netlify.app/d",new Blob([JSON.stringify({p:location.pathname,r:document.referrer})],{type:"text/plain"}))}</script>
+</body>
+</html>
